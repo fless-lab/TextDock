@@ -11,20 +11,20 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "lucide-react": "1.46.0",
+    "lucide-react": "1.82.0",
     "qrcode.react": "4.2.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.13.0",
-    "@playwright/test": "1.63.0",
-    "@types/react": "19.3.0",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "prettier": "3.9.6",
-    "twilio": "6.1.1",
+    "@vitejs/plugin-react": "6.3.0",
+    "prettier": "3.10.1",
+    "twilio": "6.3.1",
     "typescript": "7.0.2",
-    "vite": "8.3.0"
+    "vite": "8.4.0"
   }
 }
